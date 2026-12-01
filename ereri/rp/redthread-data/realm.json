@@ -165,36 +165,6 @@
           "Flashbacks": []
         }
       ]
-    },
-    {
-      "Id": "f0c52d30-201d-4953-ada2-65ceefc3b049",
-      "Title": "Chapter X",
-      "Position": 10,
-      "ArchivePath": "ereri/rp/realm-chapters/10.html",
-      "messages": [
-        {
-          "Id": "faed4db5-ecb2-413f-b6bb-84dfc57c4941",
-          "AccountId": "Pauline",
-          "Character": "Levi",
-          "Text": "ergrgth",
-          "Position": 1,
-          "Submitted": "2026-12-01T13:05:43.742756+00:00",
-          "Edited": null,
-          "FinalizedAt": null,
-          "Flashbacks": []
-        },
-        {
-          "Id": "7d562188-c82e-414d-931c-22e3587686ef",
-          "AccountId": "Pauline",
-          "Character": "Eren",
-          "Text": "thrhhtyh",
-          "Position": 2,
-          "Submitted": "2026-12-01T13:05:48.579469+00:00",
-          "Edited": null,
-          "FinalizedAt": null,
-          "Flashbacks": []
-        }
-      ]
     }
   ]
 }
